@@ -13,7 +13,7 @@ docker run -p 3000:3000 accounting-app
 
 ## 介面
 這是看全部月份消費的介面，使用者可以在此介面查看每個月的收支情況。
-![alt text](account-app/image/image.png)
+![alt text](image/image.png)
 
 這是可以看單一月份消費的介面，使用者可以在此介面查看單一月份的收支情況。
-![alt text](account-app/image/image-1.png)
+![alt text](image/image-1.png)
